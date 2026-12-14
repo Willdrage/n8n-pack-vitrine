@@ -20,12 +20,12 @@
 
 ## Architecture
 
-- **Un socle commun** que tous les workflows appellent : `01 · Config` charge les réglages, `02 · Notifier` envoie les notifications par e-mail ou Telegram, `03 · Alerte erreurs` est le workflow d'erreur partagé, qui prévient dès qu'un traitement échoue.
-- **Des workflows métier** regroupés en trois familles : trouver et signer (missions, prospection, leads, devis, onboarding), produire et encaisser (temps, factures, rapport, brief du matin), surveiller et protéger (sites, sauvegardes).
+- **Un socle commun** que tous les workflows appellent : `A · Config` charge les réglages, `B · Notifier` envoie les notifications par e-mail ou Telegram, `C · Alerte erreurs` est le workflow d'erreur partagé, qui prévient dès qu'un traitement échoue. `Setup` crée les tables à l'installation.
+- **Des workflows métier**, numérotés de 1 à 11 dans l'ordre de l'activité et regroupés en trois familles : trouver et signer (missions, prospection, leads, devis, onboarding), produire et encaisser (temps, factures, rapport, brief du matin), surveiller et protéger (sites, sauvegardes).
 - **Des workflows qui s'enchaînent** : un devis accepté lance automatiquement l'onboarding du client ; les sauvegardes archivent les tables et les workflows via l'API n8n.
 - **Des sources publiques sans clé** : flux RSS Codeur.com, BOAMP, annuaire des entreprises (INSEE / RNE) et RDAP pour l'expiration des noms de domaine.
 
-![Workflow 11 · Devis : saisie, réponse du client et relances automatiques](visuels/wf-11-devis.png)
+![Workflow 4 · Devis : saisie, réponse du client et relances automatiques](visuels/wf-11-devis.png)
 
 ## Fiabilité et qualité
 
@@ -40,7 +40,7 @@
 - **Chemin B** : n8n Cloud ou sans ligne de commande, grâce à un workflow « installateur » qui recrée workflows, identifiants et liens via l'API n8n, vérifie l'instance cible et ne crée rien en double.
 - **Packaging** : archive versionnée (SemVer, changelog), guides d'installation et d'utilisation, scripts de génération du paquet et des visuels.
 
-![Workflow 19 · Veille de missions : collecte, filtrage et score des annonces](visuels/wf-19-veille-missions.png)
+![Workflow 1 · Missions : collecte, filtrage et score des annonces](visuels/wf-19-veille-missions.png)
 
 ## Stack
 

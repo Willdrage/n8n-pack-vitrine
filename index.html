@@ -79,7 +79,7 @@
   .intro { max-width: 64ch; margin-top: 14px; color: var(--muted); }
 
   /* Familles de workflows : chaque famille a la couleur de son groupe sur le schéma */
-  .families { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 32px; }
+  .families { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 32px; }
   .family { background: var(--node); border-radius: var(--radius-node); padding: 22px; border-top: 6px solid var(--teal); }
   .family.core { border-top-color: var(--violet); }
   .family h3 { margin-bottom: 12px; }
@@ -138,9 +138,9 @@
         <path d="M 40 58 C 40 80, 96 78, 96 104"></path>
         <path d="M 96 150 C 96 172, 152 170, 152 196"></path>
       </svg>
-      <div class="n trigger"><small>Le client répond au formulaire</small><strong>11 Devis : accepté</strong></div>
-      <div class="n step"><small>Lancé automatiquement</small><strong>13 Onboarding client</strong></div>
-      <div class="n core"><small>Socle commun</small><strong>02 Notifier par e-mail</strong></div>
+      <div class="n trigger"><small>Le client répond au formulaire</small><strong>4 Devis : accepté</strong></div>
+      <div class="n step"><small>Lancé automatiquement</small><strong>5 Onboarding client</strong></div>
+      <div class="n core"><small>Socle commun</small><strong>B Notifier par e-mail</strong></div>
     </div>
   </header>
 
@@ -154,37 +154,42 @@
 
   <section id="contenu">
     <h2>Ce que fait le pack</h2>
-    <p class="intro">Onze workflows métier, regroupés selon le moment de l'activité, s'appuient sur un socle commun de quatre workflows que tous appellent.</p>
+    <p class="intro">Onze workflows métier, numérotés de 1 à 11 dans l'ordre de l'activité, s'appuient sur un socle commun : A, B et C sont appelés par tous, Setup prépare les tables à l'installation.</p>
 
     <div class="families">
       <div class="family">
         <h3>Trouver et signer</h3>
         <ul>
-          <li><span class="id">19</span><span><b>Missions</b><em>Codeur.com et BOAMP, annonces filtrées et notées</em></span></li>
-          <li><span class="id">20</span><span><b>Prospection</b><em>entreprises locales, relances</em></span></li>
-          <li><span class="id">10</span><span><b>Leads</b><em>formulaire de contact, accusé de réception</em></span></li>
-          <li><span class="id">11</span><span><b>Devis</b><em>suivi et deux relances</em></span></li>
-          <li><span class="id">13</span><span><b>Onboarding</b><em>bienvenue et questionnaire de démarrage</em></span></li>
+          <li><span class="id">1</span><span><b>Missions</b><em>Codeur.com et BOAMP, annonces filtrées et notées</em></span></li>
+          <li><span class="id">2</span><span><b>Prospection</b><em>entreprises locales, relances</em></span></li>
+          <li><span class="id">3</span><span><b>Leads</b><em>formulaire de contact, accusé de réception</em></span></li>
+          <li><span class="id">4</span><span><b>Devis</b><em>suivi et deux relances</em></span></li>
+          <li><span class="id">5</span><span><b>Onboarding</b><em>bienvenue et questionnaire de démarrage</em></span></li>
         </ul>
       </div>
       <div class="family">
-        <h3>Produire, encaisser, surveiller</h3>
+        <h3>Produire et encaisser</h3>
         <ul>
-          <li><span class="id">14</span><span><b>Temps</b><em>saisie et récapitulatif hebdomadaire</em></span></li>
-          <li><span class="id">12</span><span><b>Factures</b><em>cinq niveaux de relance</em></span></li>
-          <li><span class="id">15</span><span><b>Rapport mensuel</b><em>chiffre d'affaires, URSSAF, TVA</em></span></li>
-          <li><span class="id">17</span><span><b>Brief</b><em>chaque matin à 8 h</em></span></li>
-          <li><span class="id">16</span><span><b>Sites</b><em>pannes et expiration des domaines</em></span></li>
-          <li><span class="id">18</span><span><b>Sauvegardes</b><em>archive quotidienne</em></span></li>
+          <li><span class="id">6</span><span><b>Temps</b><em>saisie et récapitulatif hebdomadaire</em></span></li>
+          <li><span class="id">7</span><span><b>Factures</b><em>cinq niveaux de relance</em></span></li>
+          <li><span class="id">8</span><span><b>Rapport mensuel</b><em>chiffre d'affaires, URSSAF, TVA</em></span></li>
+          <li><span class="id">9</span><span><b>Brief</b><em>chaque matin à 8 h</em></span></li>
+        </ul>
+      </div>
+      <div class="family">
+        <h3>Surveiller et protéger</h3>
+        <ul>
+          <li><span class="id">10</span><span><b>Sites</b><em>pannes et expiration des domaines</em></span></li>
+          <li><span class="id">11</span><span><b>Sauvegardes</b><em>archive quotidienne</em></span></li>
         </ul>
       </div>
       <div class="family core">
         <h3>Socle commun</h3>
         <ul>
-          <li><span class="id">00</span><span><b>Setup</b><em>crée les 7 tables, ajoute ou retire la démo</em></span></li>
-          <li><span class="id">01</span><span><b>Config</b><em>les 48 réglages, lus par tous les workflows</em></span></li>
-          <li><span class="id">02</span><span><b>Notifier</b><em>e-mail et/ou Telegram</em></span></li>
-          <li><span class="id">03</span><span><b>Alerte erreurs</b><em>prévient dès qu'un traitement échoue</em></span></li>
+          <li><span class="id">A</span><span><b>Config</b><em>les 48 réglages, lus par tous les workflows</em></span></li>
+          <li><span class="id">B</span><span><b>Notifier</b><em>e-mail et/ou Telegram</em></span></li>
+          <li><span class="id">C</span><span><b>Alerte erreurs</b><em>prévient dès qu'un traitement échoue</em></span></li>
+          <li><span class="id">&nbsp;</span><span><b>Setup</b><em>crée les 7 tables, ajoute ou retire la démo</em></span></li>
         </ul>
       </div>
     </div>
@@ -192,7 +197,7 @@
 
   <section id="architecture">
     <h2>Architecture</h2>
-    <p class="intro">Tous les workflows chargent leurs réglages depuis 01 et passent par 02 pour prévenir. Les données vivent dans sept tables n8n partagées, et les sources externes sont publiques et sans clé : flux RSS, BOAMP, annuaire des entreprises (INSEE, RNE) et RDAP des noms de domaine.</p>
+    <p class="intro">Tous les workflows chargent leurs réglages depuis A Config et passent par B Notifier pour prévenir. Les données vivent dans sept tables n8n partagées, et les sources externes sont publiques et sans clé : flux RSS, BOAMP, annuaire des entreprises (INSEE, RNE) et RDAP des noms de domaine.</p>
     <div class="tables" aria-label="Les 7 tables">
       <span>clients</span><span>devis</span><span>factures</span><span>temps</span><span>sites</span><span>missions</span><span>prospects</span>
     </div>
@@ -201,8 +206,8 @@
       <figcaption>Vue d'ensemble : entrées, workflows métier, tables de données et socle commun.</figcaption>
     </figure>
     <figure>
-      <img src="visuels/wf-11-devis.png" alt="Capture du workflow 11 Devis dans l'éditeur n8n, avec ses trois branches : nouveau devis, réponse du client et suivi quotidien des relances." loading="lazy">
-      <figcaption>Le workflow 11 Devis : enregistrement d'un devis, réponse du client (qui lance l'onboarding s'il accepte) et relances automatiques du lundi au vendredi à 9 h.</figcaption>
+      <img src="visuels/wf-11-devis.png" alt="Capture du workflow 4 Devis dans l'éditeur n8n, avec ses trois branches : nouveau devis, réponse du client et suivi quotidien des relances." loading="lazy">
+      <figcaption>Le workflow 4 Devis : enregistrement d'un devis, réponse du client (qui lance l'onboarding s'il accepte) et relances automatiques du lundi au vendredi à 9 h.</figcaption>
     </figure>
   </section>
 
@@ -227,8 +232,8 @@
       </div>
     </div>
     <figure>
-      <img src="visuels/wf-19-veille-missions.png" alt="Capture du workflow 19 Veille de missions dans l'éditeur n8n : collecte des flux, filtrage, score et enregistrement des annonces." loading="lazy">
-      <figcaption>Le workflow 19 Veille de missions : collecte toutes les 30 minutes, filtre par mots exclus et note chaque annonce.</figcaption>
+      <img src="visuels/wf-19-veille-missions.png" alt="Capture du workflow 1 Missions dans l'éditeur n8n : collecte des flux, filtrage, score et enregistrement des annonces." loading="lazy">
+      <figcaption>Le workflow 1 Missions : collecte toutes les 30 minutes, filtre par mots exclus et note chaque annonce.</figcaption>
     </figure>
   </section>
 
