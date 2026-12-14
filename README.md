@@ -2,6 +2,8 @@
 
 **15 workflows n8n reliés entre eux pour automatiser l'activité d'un développeur ou consultant freelance en France** : demandes de contact, devis et relances, factures et relances d'impayés, accueil client, suivi du temps, rapport mensuel de chiffre d'affaires et de cotisations, surveillance de sites, sauvegardes, veille de missions et prospection locale.
 
+> **Site de présentation : [willdrage.github.io/n8n-pack-vitrine](https://willdrage.github.io/n8n-pack-vitrine/)**
+>
 > Ce dépôt est une **vitrine** : il présente l'architecture et les choix techniques du projet. Les workflows eux-mêmes ne sont pas publiés ici.
 
 ![Architecture du pack](visuels/architecture.png)
